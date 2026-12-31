@@ -1,0 +1,6 @@
+# Lexical design by semantic neighborhood
+Start from an activity such as bringing a boat ashore. List participants, tools, phases, failures, judgments and conversational routines. Sketch the domain before assigning roots. Group senses by speaker decisions such as whether the boat touched land, remained afloat or became unusable. Compare a single broad verb, a pair of verbs, and a productive result construction.
+
+Record a positive scene, boundary case, excluded use, collocate and typical argument frame per consequential sense. A word for boarding a vessel might extend to entering service. Test both uses with the same object and document the metaphor. Distinguish homonyms from related senses and accidental translation overlap. Keep lexical gaps if a paraphrase works. Compare candidate concepts in CLICS and Concepticon, then test actual usage in a grammar.
+
+Build families through derivation and compounds, reserving separate roots for established distinctions. Prioritize function words, frequent combinations and missing scene vocabulary over isolated rare nouns. Revisit idioms, taboo replacements, affection, humor and technical terminology in dialogue. Track uncovered tokens separately from uncovered meanings. Deliver entries, related senses, rejected calques and an unseen scene.

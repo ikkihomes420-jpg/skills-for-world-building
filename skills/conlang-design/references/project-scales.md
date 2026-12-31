@@ -2,16 +2,21 @@
 
 Use this reference when deciding how much language architecture the request actually needs. Do not impose a full reference grammar on a user who needs ten coherent place names; do not treat a list of names as adequate when the user needs dialogue, translation, or a historical family.
 
-## Scope Levels
+## Maturity scale 2.0
 
-| Level | Appropriate for | Required foundation | Minimum deliverables | Do not promise |
-|---|---|---|---|---|
-| **0. Naming system** | Personal names, place names, objects, factions, limited flavor text | Sound inventory, phonotactics, word shapes, name-formation rules, orthographic convention | Design brief, 20–50 generated/curated forms, formation table, pronunciation key | Fluent prose, full grammar, historical realism |
-| **1. Fragment language** | Mottoes, ritual formulas, songs, short inscriptions, signature phrases | Level 0 plus pronouns/particles or a deliberately restricted construction set | Canon, phrase grammar, 30–100 entries, analyzed exemplar texts | Open-ended translation |
-| **2. Dialogue language** | Fictional dialogue, tabletop roleplay, daily-use scenes, short letters | Level 1 plus core clause syntax, polarity, questions, TAM strategy, deixis, core lexicon, register policy | 150–500 entries, key paradigms, 10+ sentence tests, dialogue corpus | Full expressive coverage or a language family |
-| **3. Documented synchronic language** | Reference grammar, sustained fiction, substantial translation, learning materials | Level 2 plus broad syntax, productive morphology, lexicon policy, writing policy, corpus/regression suite | Canon, grammar outline, structured lexicon, 500+ entries or defined derivational coverage, analyzed texts, audit | Historical depth unless separately designed |
-| **4. Naturalistic synchronic language** | Linguistically plausible culture/language portrayal, advanced artlang | Level 3 plus motivated variation, contact effects, lexical strata, nontrivial distributional evidence, partial history | Everything in Level 3 plus change ledger, register/dialect notes, historical explanations for opaque patterns | Complete family reconstruction |
-| **5. Historical family or reconstruction** | Proto-languages, daughters, diachronic narrative, comparative work | Level 4 plus a source stage, chronology, correspondence sets, daughter profiles, etymology graph | Proto-canon, ordered change ledgers, cognate sets, daughter derivations, comparative tests | Exhaustive natural-language documentation without a defined scope |
+These entry ranges are optional planning estimates. Demonstrated use determines the level. Record evidence and limitations for each axis in templates/readiness.csv. Mark untested abilities unknown. Treat historical depth, dialects, family reconstruction and script development as separate assessments at any level. Preserve legacy scale labels on earlier decisions.
+
+| Level | Suggested entries | Demonstration |
+|---|---|---|
+| 0 Concept | 0–25 | Compare two design choices against a brief and identify a test scene |
+| 1 Naming or fragment | 25–200 | Derive unseen names or bounded phrases, give pronunciation and state limits |
+| 2 Basic dialogue | 200–750 | Handle a conversation, question, refusal and repair with recurring vocabulary |
+| 3 Functional | 750–2,000 | Complete unseen everyday tasks and explain ambiguities without recurring gaps |
+| 4 Literary | 2,000–5,000 | Sustain contrasting narrators, figurative meaning and reference across scenes |
+| 5 Advanced naturalistic | 5,000–10,000 | Explain variation, productivity and opaque constructions with coherent evidence |
+| 6 Extensively documented | 10,000+ | Independent use of grammar, dictionary, analyzed corpus and reproducible release |
+
+For specialized projects define an equivalent demonstration consistent with the brief. Assess conversational performance, grammatical and lexical coverage, translation fidelity, pronunciation, historical consistency, genre diversity and documentation separately. State denominator and sample for every metric. A release requires review of unresolved blockers within its promised scope.
 
 ## Completion Gates
 

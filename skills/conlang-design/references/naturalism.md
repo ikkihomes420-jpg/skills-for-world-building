@@ -1,0 +1,6 @@
+# Motivating naturalistic variation
+For an opaque pattern, write the older transparent construction, a context permitting two readings, a reanalysis, the groups adopting it, and the modern residue. Check that intermediate speakers can still communicate. Preserve competing variants during diffusion. For marked categories compare frequency, explicit marking and neutral contexts separately. Test redundancy by dropping each cue in noisy dialogue.
+
+Example path for a fictional motion verb tara. A person goes to fish, then intends to fish even without travelling. The construction spreads to stationary predicates. Frequent unstressed tara becomes ta, then enclitic =ta and eventually a future suffix. Test an inanimate subject, a literal journey, a deliberate plan and an accidental event. Distinguish semantic bleaching from phonetic erosion. Confirm suffix status with host selection and intervening material before changing segmentation.
+
+For frequency effects compare the same form in formulaic and careful speech. Keep counts and contexts, or label predicted frequency as conjecture. Trace a fossilized ending in a greeting, a compound whose meaning lexicalized, leveling of an alternating stem by analogy, and suppletion via competing stems only where each serves the brief. Record a surviving counterexample. Avoid a quota of irregularities.

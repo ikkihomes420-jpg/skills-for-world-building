@@ -7,5 +7,5 @@
   "allow_duplicate_forms": false,
   "allow_spaces": false,
   "allow_empty_optional_columns": true,
-  "allowed_statuses": ["approved", "provisional", "deprecated", "exception"]
+  "allowed_statuses": ["approved", "proposed", "deprecated", "open"]
 }

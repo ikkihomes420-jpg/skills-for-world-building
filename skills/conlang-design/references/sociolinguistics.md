@@ -1,0 +1,6 @@
+# Speaker and register matrix
+Define speakers by community, languages acquired, mobility, institutions, audience and situation. Avoid fixed speech assigned to an identity. Specify address choices, prestige, solidarity, audience design and consequences of a mismatch. Distinguish a school standard from household and professional norms. Include generational uptake, heritage competence, stigmatized forms and deliberate switching where relevant.
+
+Hold a water request constant. For a child and parent try shared ellipsis. For a soldier speaking upward test rank and explicit permission. For a merchant test quantity and price. For a diplomat test an indirect request and title. For a priest compare ordinary and ceremonial formulas. For friends test teasing or a familiar particle. Treat these as hypotheses. Give each speaker a second setting where the first choice becomes inappropriate or stays unchanged.
+
+For jargon, slang, insults, euphemisms and profanity record who can say it, target, severity, era, literal gloss and conventional force. Track code-switch points and why the other participant understands. Check whether translations preserve tone without importing source-language stereotypes.

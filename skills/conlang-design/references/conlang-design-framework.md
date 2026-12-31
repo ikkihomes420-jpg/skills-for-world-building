@@ -120,7 +120,7 @@ Build the lexicon as a semantic network, not an alphabetical list. Establish cor
 | Collocation and idiom | Which verbs, classifiers, metaphors, and particles co-occur | Translate short natural passages without word-for-word calques. |
 | Lexical history | Roots, loans, semantic shifts, and register | Explain nontransparent forms and competing synonyms. |
 
-Give every entry a stable identifier or canonical headword and record: form, phonemic form, part of speech, concise definition, semantic field, morphology, valency if verbal, register, examples, derivation, etymology, and status (native, loan, archaic, coined, uncertain). Permit homophony only under an explicit policy, and distinguish exact homophones from orthographic or morphological collisions.
+Give every entry a stable identifier or canonical headword and record: form, phonemic form, part of speech, concise definition, semantic field, morphology, valency if verbal, register, examples, derivation, etymology, approval state, provenance (native, loan, coined, uncertain) and usage period. Permit homophony only under an explicit policy, and distinguish exact homophones from orthographic or morphological collisions.
 
 ## 6. Pragmatics, Variation, and Register
 

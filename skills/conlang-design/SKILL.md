@@ -1,9 +1,11 @@
 ---
 name: conlang-design
+metadata:
+  version: "2.0"
 description: Design, expand, document, audit, test, translate, or evolve constructed languages as coherent, versioned communicative systems. Use for artlangs, auxiliary languages, naming systems, fictional language families, phonology, phonotactics, grammar, morphology, syntax, lexicon design, word generation, scripts, romanization, diachrony, corpus work, interlinear glossing, translation, language data, rule-based generators, and conlang workbench or release workflows.
 ---
 
-# Conlang Design Toolkit
+# Conlang Design Toolkit 2.0
 
 Build a language as a **documented, testable communicative system**, not a word list, a naming aesthetic, or a collection of unrelated typological features. Preserve canon, state assumptions, distinguish evidence from invention, and test every change across the systems it touches. Match the effort to the promised use: a naming system and a historically layered language family require different evidence.
 
@@ -13,12 +15,27 @@ Build a language as a **documented, testable communicative system**, not a word 
 2. **Declare scope and constraints.** Set a project scale, a measurable completion test, and non-negotiable constraints before adding features.
 3. **Maintain one source of truth.** Keep stable records for approved canon, decisions, lexicon, rules, examples, tests, and releases.
 4. **Design interfaces, not isolated parts.** Check phonology against morphology, morphology against syntax, grammar against semantics, and all of them against corpus use.
-5. **Separate state.** Label every item as **approved**, **proposed**, **deprecated**, **exception**, or **open**. Generated output is proposed by default.
+5. **Separate state.** Label every item as **approved**, **proposed**, **deprecated**, or **open**. Record exceptions independently in exception_reason with scope and rule ID. Generated output is proposed by default.
 6. **Record provenance.** Identify whether a form or rule is hand-created, generated, derived, inherited, borrowed, calqued, reconstructed, or otherwise sourced.
 7. **Test productive claims.** Derive novel forms, analyze existing ones, and use connected text. A table without examples is not proof of a usable system.
 8. **Do not silently retcon.** Preserve established forms and rules until a decision records the rationale, impact, migration, and regression tests.
 
 ## Route the Request and Load Only Relevant Resources
+
+For v2 use the relevant guides below in addition to the task table. Treat all paths as relative to the skill directory. For substantial world-building connect structure, history, culture, society and geography in the project ledger. For limited tasks use only the relevant dimensions.
+
+| Decision | Reference files |
+|---|---|
+| Brief, maturity, evidence | `references/design-foundations.md`, `references/project-scales.md`, `references/research-bibliography.md` |
+| Structural comparison and organic change | `references/linguistic-typology.md`, `references/naturalism.md` |
+| Sounds, connected speech and generation | `references/phonetics-and-phonology.md`, `references/phonotactics-and-prosody.md` |
+| Paradigms, clauses and interpretation | `references/morphology.md`, `references/syntax.md`, `references/semantics.md` |
+| Vocabulary, cultural domains and real-world sourcing | `references/lexical-development.md`, `references/cultural-integration.md` |
+| Interaction, speaker variation and dialects | `references/pragmatics.md`, `references/sociolinguistics.md`, `references/dialect-development.md` |
+| Reconstruction, divergence and multilingualism | `references/historical-linguistics.md`, `references/language-families.md`, `references/language-contact.md` |
+| Map, timeline, names and orthography | `references/worldbuilding-integration.md`, `references/naming-and-toponymy.md`, `references/writing-systems.md` |
+| Dialogue, performance and evaluation | `references/translation.md`, `references/corpus-development.md`, `examples/pier.md` |
+| Every v2 data operation, migration or release | `references/quality-assurance.md` and `schemas/bundle.schema.json` take precedence over older illustrative workbench layouts. |
 
 | Need | First action | Required result | Read / use |
 |---|---|---|---|
@@ -55,7 +72,7 @@ Treat **constraints** as testable requirements, not aesthetic notes. For each `C
 Work through the following gates. Permit iteration, but record the changed decision and rerun downstream tests whenever a gate changes.
 
 1. **Brief and profile gate.** Define the use case, scale, completion test, design promise, hard constraints, and a compatible typological skeleton. Exclude irrelevant feature creep.
-2. **Phonology gate.** Declare contrasts, allophony, syllable structures, processes, prosody, spelling implications, and a 30–50-form curated sample. Verify legal forms, edge sequences, and a stated tokenization policy.
+2. **Phonology gate.** Declare contrasts, allophony, syllable structures, processes, prosody, spelling implications, and a curated sample scaled to the brief. Verify legal forms, edge sequences, and a stated tokenization policy.
 3. **Grammar gate.** Define meaning, form, distribution, co-occurrence restrictions, and exceptions before completing paradigms. Cover ordinary clauses before rare or decorative constructions.
 4. **Lexicon and derivation gate.** Add function words, core roots, common constructions, productive formation, and semantic fields required by the completion test. Keep candidate output separate from approved entries.
 5. **Text gate.** Test forms and paradigms in analyzed assertions, questions, negation, commands, possession, clause linking, dialogue, and use-case-specific text. Back-translate or paraphrase consequential examples.
@@ -122,7 +139,7 @@ Use `references/glossing-and-example-data.md` for interlinear conventions. Segme
 | Reverse | Back-translation or paraphrase. | Ambiguities and gaps become visible and actionable. |
 | Interchange | Export/import a project bundle without losing identifiers or relations. | Round trip preserves approved records and reports any lossy fields. |
 
-Run `python scripts/audit_conlang.py lexicon.csv --config phonology-audit-config.json` for a CSV lexicon’s declared structural constraints. Run `python scripts/validate_language_bundle.py language.json` for a structured bundle. Use `--json` or `--strict` where appropriate. Read `references/workbench-artifacts.md` before releasing a structured project.
+For v2 see `references/quality-assurance.md` first. Run `python scripts/audit_conlang.py lexicon.csv --config phonology-audit-config.json` for a CSV lexicon’s declared structural constraints. Run `python scripts/validate_language_bundle.py language.json` for a structured bundle. Use `--json` or `--strict` where appropriate. Read `references/workbench-artifacts.md` before releasing a structured project.
 
 These checks find declared structural problems only. They do not prove grammaticality, IPA accuracy, naturalism, semantic suitability, historical plausibility, originality, or cultural appropriateness. Always follow a clean machine report with linguistic and corpus review.
 

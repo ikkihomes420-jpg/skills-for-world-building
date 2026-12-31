@@ -2,6 +2,8 @@
 
 Use these compact artifacts when a language will be extended, audited, translated, generated, exchanged, or published. Store the canonical version in JSON or YAML and keep identifiers stable after first approval. Use CSV as a lexicon-oriented view, not as the sole source of truth for a rich project.
 
+The layouts below illustrate the older 1.1 data model and richer design notes. For executable v2 fields and limitations use quality-assurance.md and examples/pier.json. Keep notes that exceed the executable subset alongside the bundle.
+
 ## Contents
 
 1. [Language manifest and constraints](#1-language-manifest-and-constraints)
@@ -100,7 +102,7 @@ lexicon:
       romanization: form
       ipa: /form/
     tokenization: [ph-f, ph-o, ph-r, ph-m]
-    status: proposed | approved | deprecated | exception | open
+    status: proposed | approved | deprecated | open
     provenance:
       type: hand_created | generated | derived | inherited | borrowed | calqued | reconstructed | other
       source: GEN-2026-01 | D-004 | null
@@ -275,7 +277,7 @@ Prioritize contradictions that block generation, parsing, or translation. Preser
 
 Legacy bundles using `phonology.phonemes` as plain strings, `profile`, `writing`, `lexicon`, `rules`, and `corpus` remain valid inputs for the local validator. The richer 1.1 structures are recommended rather than mandatory, except in a project that declares a 1.1-specific completion or release requirement. Convert legacy structures deliberately; do not rewrite an active canon solely to adopt a new schema.
 
-Use `templates/language-bundle-template.json` for a new 1.1-style project, `templates/lexicon-template.csv` for spreadsheet workflow, and `templates/generation-validation-log.yaml` for derivation and promotion reviews.
+Use `templates/language-bundle-template.json` for a new v2 project, `templates/lexicon-template.csv` for spreadsheet workflow, and `templates/generation-validation-log.yaml` for derivation and promotion reviews.
 
 ## Provenance
 

@@ -1,0 +1,464 @@
+{
+  "schema_version": "2.0",
+  "language": {
+    "id": "pier-demo",
+    "name": "Pana Pier",
+    "version": "0.1.0",
+    "purpose": "Spotting ferries",
+    "maturity": 1
+  },
+  "profile": {
+    "order": "SOV"
+  },
+  "writing": {
+    "direction": "LTR",
+    "unicode_normalization": "NFC"
+  },
+  "phonology": {
+    "normalization": "NFC",
+    "tokenization": "longest_match",
+    "phonemes": [
+      {
+        "id": "ph-p",
+        "symbol": "p",
+        "ipa": "p",
+        "generator_weight": 1
+      },
+      {
+        "id": "ph-a",
+        "symbol": "a",
+        "ipa": "a",
+        "generator_weight": 2
+      },
+      {
+        "id": "ph-t",
+        "symbol": "t",
+        "ipa": "t",
+        "generator_weight": 1
+      },
+      {
+        "id": "ph-i",
+        "symbol": "i",
+        "ipa": "i",
+        "generator_weight": 1
+      },
+      {
+        "id": "ph-k",
+        "symbol": "k",
+        "ipa": "k",
+        "generator_weight": 1
+      },
+      {
+        "id": "ph-u",
+        "symbol": "u",
+        "ipa": "u",
+        "generator_weight": 1
+      },
+      {
+        "id": "ph-m",
+        "symbol": "m",
+        "ipa": "m",
+        "generator_weight": 1
+      },
+      {
+        "id": "ph-s",
+        "symbol": "s",
+        "ipa": "s",
+        "generator_weight": 1
+      },
+      {
+        "id": "ph-n",
+        "symbol": "n",
+        "ipa": "n",
+        "generator_weight": 1
+      }
+    ],
+    "groups": [
+      {
+        "id": "C",
+        "members": [
+          "ph-p",
+          "ph-t",
+          "ph-k",
+          "ph-m",
+          "ph-s",
+          "ph-n"
+        ]
+      },
+      {
+        "id": "V",
+        "members": [
+          "ph-a",
+          "ph-i",
+          "ph-u"
+        ]
+      }
+    ],
+    "syllable_templates": [
+      {
+        "id": "CV",
+        "slots": [
+          {
+            "group": "C"
+          },
+          {
+            "group": "V"
+          }
+        ]
+      }
+    ],
+    "illegal_clusters": [],
+    "syllables": [
+      1,
+      3
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "L-0001",
+      "headword": "mi",
+      "pos": "PRON",
+      "forms": {
+        "ipa": "mi",
+        "romanization": "mi"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0001",
+          "gloss": "1SG",
+          "definition": "speaker"
+        }
+      ]
+    },
+    {
+      "id": "L-0002",
+      "headword": "ti",
+      "pos": "PRON",
+      "forms": {
+        "ipa": "ti",
+        "romanization": "ti"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0002",
+          "gloss": "2SG",
+          "definition": "addressee"
+        }
+      ]
+    },
+    {
+      "id": "L-0003",
+      "headword": "pana",
+      "pos": "N",
+      "forms": {
+        "ipa": "pana",
+        "romanization": "pana"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0003",
+          "gloss": "boat",
+          "definition": "small ferry"
+        }
+      ]
+    },
+    {
+      "id": "L-0004",
+      "headword": "saku",
+      "pos": "V",
+      "forms": {
+        "ipa": "saku",
+        "romanization": "saku"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0004",
+          "gloss": "see",
+          "definition": "spot visually"
+        }
+      ]
+    },
+    {
+      "id": "L-0005",
+      "headword": "ka",
+      "pos": "PART",
+      "forms": {
+        "ipa": "ka",
+        "romanization": "ka"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0005",
+          "gloss": "Q",
+          "definition": "polar question"
+        }
+      ]
+    },
+    {
+      "id": "L-0006",
+      "headword": "nu",
+      "pos": "PART",
+      "forms": {
+        "ipa": "nu",
+        "romanization": "nu"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0006",
+          "gloss": "NEG",
+          "definition": "clause negation"
+        }
+      ]
+    },
+    {
+      "id": "L-0007",
+      "headword": "napa",
+      "pos": "N",
+      "forms": {
+        "ipa": "napa",
+        "romanization": "napa"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0007",
+          "gloss": "pier",
+          "definition": "boarding platform"
+        }
+      ]
+    },
+    {
+      "id": "L-0008",
+      "headword": "su",
+      "pos": "PART",
+      "forms": {
+        "ipa": "su",
+        "romanization": "su"
+      },
+      "status": "approved",
+      "provenance": {
+        "type": "hand_created",
+        "source": "fictional demonstration"
+      },
+      "senses": [
+        {
+          "id": "S-0008",
+          "gloss": "POL",
+          "definition": "polite address"
+        }
+      ]
+    }
+  ],
+  "paradigms": [
+    {
+      "pos": "N",
+      "cells": {
+        "SG": {},
+        "PL": {
+          "suffix": "mi"
+        }
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "R-001",
+      "order": 1,
+      "transform": "S O (NEG) V (Q) (POL)"
+    }
+  ],
+  "history": {
+    "forms": [
+      "pana",
+      "napa",
+      "pati"
+    ],
+    "changes": [
+      {
+        "id": "SC-001",
+        "input": [
+          "p"
+        ],
+        "output": [
+          "f"
+        ],
+        "left": "#",
+        "order": 1
+      },
+      {
+        "id": "SC-002",
+        "input": [
+          "a"
+        ],
+        "output": [
+          "e"
+        ],
+        "left": "f",
+        "order": 2
+      }
+    ]
+  },
+  "cognates": [
+    [
+      "p a n a",
+      "f e n a"
+    ],
+    [
+      "n a p a",
+      "n a p a"
+    ],
+    [
+      "p a t i",
+      "f e t i"
+    ]
+  ],
+  "etymologies": [
+    {
+      "id": "E-001",
+      "parent": "L-0003",
+      "child": "coast:fena",
+      "type": "inherited"
+    }
+  ],
+  "external_ids": [
+    "coast:fena"
+  ],
+  "corpus": [
+    {
+      "id": "EX-001",
+      "text": "ti pana saku ka su",
+      "segmented": "ti pana saku ka su",
+      "gloss": "2SG boat see Q POL",
+      "translation": "Do you see the ferry, sir?",
+      "lexemes": [
+        "L-0002",
+        "L-0003",
+        "L-0004",
+        "L-0005",
+        "L-0008"
+      ],
+      "rules": [
+        "R-001"
+      ]
+    },
+    {
+      "id": "EX-002",
+      "text": "mi pana nu saku",
+      "segmented": "mi pana nu saku",
+      "gloss": "1SG boat NEG see",
+      "translation": "I don't see the ferry.",
+      "lexemes": [
+        "L-0001",
+        "L-0003",
+        "L-0006",
+        "L-0004"
+      ],
+      "rules": [
+        "R-001"
+      ]
+    },
+    {
+      "id": "EX-003",
+      "text": "mi panami saku",
+      "segmented": "mi pana-mi saku",
+      "gloss": "1SG boat-PL see",
+      "translation": "I see the ferries.",
+      "lexemes": [
+        "L-0001",
+        "L-0003",
+        "L-0004"
+      ],
+      "rules": [
+        "R-001"
+      ]
+    }
+  ],
+  "abbreviations": [
+    "1SG",
+    "2SG",
+    "Q",
+    "POL",
+    "NEG",
+    "PL"
+  ],
+  "tests": [
+    {
+      "id": "T-001",
+      "kind": "form",
+      "input": "pana",
+      "expected": true
+    },
+    {
+      "id": "T-002",
+      "kind": "form",
+      "input": "pta",
+      "expected": false
+    },
+    {
+      "id": "T-003",
+      "kind": "history",
+      "input": "pana",
+      "expected": "fena"
+    },
+    {
+      "id": "T-004",
+      "kind": "history",
+      "input": "napa",
+      "expected": "napa"
+    },
+    {
+      "id": "T-005",
+      "kind": "paradigm",
+      "input": "L-0003",
+      "expected": {
+        "SG": "pana",
+        "PL": "panami"
+      }
+    },
+    {
+      "id": "T-006",
+      "kind": "translation",
+      "input": "EX-002",
+      "expected": "I don't see the ferry."
+    }
+  ],
+  "release": {
+    "bundle_schema_version": "2.0",
+    "language_version": "0.1.0",
+    "public_scope": "private"
+  }
+}

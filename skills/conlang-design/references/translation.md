@@ -1,0 +1,6 @@
+# Translation and production
+Freeze a line ID and source revision. Identify speaker, addressee, intent, subtext, referents, timing and visible action. Draft the natural response from the scene. Then align the source propositions and record losses, justified additions and alternatives. Back-translate with the source hidden where possible. Test a change of speaker and an interrupted delivery. Use glossing-and-example-data.md for analysis.
+
+For performance use templates/performance.csv. Include the final line, IPA, reader aid, syllable stress, pauses, optional reductions, intended emphasis, duration target, free translation and canon version. Give a difficult contrast in isolation and in the line. Compare careful and fast readings. Record audio or coaching only when requested and available. Mark timing unmeasured until checked. For subtitles verify reading time, line breaks, names and visual sync in the target medium.
+
+Bundle a pronunciation key, approved glossary, analyzed lines, dictionary, outstanding decisions, credit and permitted distribution, version and correction process according to the commission. For teaching add a dialogue, substitution exercise and answer key. For a revision identify changed recordings, captions, art and earlier scenes by ID. Never represent a draft or unreviewed audio as approved.

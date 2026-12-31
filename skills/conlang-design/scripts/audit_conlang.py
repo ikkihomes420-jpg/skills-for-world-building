@@ -236,7 +236,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--config", required=True, type=Path, help="JSON audit configuration")
     parser.add_argument("--json", action="store_true", help="Emit a machine-readable JSON report")
     parser.add_argument(
-        "--fail-on-warning",
+        "--fail-on-warning", "--strict",
         action="store_true",
         help="Return a non-zero exit code when warnings are found as well as errors.",
     )
@@ -245,6 +245,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
+    sys.stdout.reconfigure(encoding="utf8")
     try:
         config = load_json(args.config)
         issues, row_count = collect_issues(args.lexicon, config)

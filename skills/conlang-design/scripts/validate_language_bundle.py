@@ -49,10 +49,11 @@ def main() -> int:
     parser.add_argument("bundle", type=Path, help="JSON file containing language state")
     parser.add_argument("--strict", action="store_true", help="Treat warnings as a failing result")
     args = parser.parse_args()
+    sys.stdout.reconfigure(encoding="utf8")
 
     report: dict[str, list[dict[str, str]]] = {"errors": [], "warnings": []}
     try:
-        data = json.loads(args.bundle.read_text(encoding="utf-8"))
+        data = json.loads(args.bundle.read_text(encoding="utf-8-sig"))
     except FileNotFoundError:
         print(json.dumps({"errors": [{"code": "FILE", "message": "Bundle file was not found."}]}))
         return 2
@@ -70,10 +71,28 @@ def main() -> int:
             add(report, "errors", "SECTION", f"Missing required section: {section}.")
 
     schema_version = data.get("schema_version")
+    if schema_version == "2.0":
+        from workbench import schema_check, lexicon as check_lexicon, corpus as check_corpus, etymology, index
+        try:
+            schema_check(data)
+            index(data["tests"])
+            etymology(data)
+            for issue in check_lexicon(data) + check_corpus(data)["errors"]:
+                add(report, "errors", "REFERENCE", issue)
+        except (TypeError, ValueError, KeyError, ImportError) as exc:
+            add(report, "errors", "SCHEMA", str(exc))
+        if report["errors"]:
+            print(json.dumps(report, indent=2))
+            return 1
+    if schema_version == "2.0" and mapping(data.get("release")).get("bundle_schema_version", "2.0") != "2.0":
+        add(report, "errors", "SCHEMA_VERSION", "Release and bundle schema versions differ.")
     if schema_version is None:
         add(report, "warnings", "SCHEMA_VERSION", "No schema_version; treating the bundle as legacy-compatible.")
     elif not nonempty(schema_version):
         add(report, "errors", "SCHEMA_VERSION", "schema_version must be a non-empty string.")
+
+    elif schema_version not in {"1.0", "1.1", "2.0"}:
+        add(report, "warnings", "SCHEMA_VERSION", "Unknown schema version, only legacy checks applied.")
 
     language = mapping(data.get("language"))
     if not nonempty(language.get("id")) or not nonempty(language.get("version")):
@@ -244,7 +263,7 @@ def main() -> int:
                 add(report, "warnings", "SENSE_DEFINITION", f"Approved {sense_label} lacks a definition.")
 
     for form, count in Counter(forms).items():
-        if count > 1:
+        if count > 1 and schema_version != "2.0":
             add(report, "errors", "DUPLICATE", f"Duplicate headword after case-folding: '{form}' ({count} entries).")
 
     all_rules: list[tuple[str, Any]] = []

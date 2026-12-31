@@ -6,11 +6,11 @@ Use this file to test generated forms and meaningful connected language. Give ev
 
 | Test ID | Domain | Purpose | Target feature(s) | Status | Last checked | Notes |
 |---|---|---|---|---|---|---|
-| P-001 | Phonology | Minimal-pair contrast | [ ] | Draft | [ ] | [ ] |
-| M-001 | Morphology | Regular paradigm | [ ] | Draft | [ ] | [ ] |
-| S-001 | Syntax | Basic transitive clause | [ ] | Draft | [ ] | [ ] |
-| D-001 | Discourse | Short dialogue | [ ] | Draft | [ ] | [ ] |
-| T-001 | Translation | Idiomatic paraphrase | [ ] | Draft | [ ] | [ ] |
+| T-101 | Phonology | Minimal-pair contrast | [ ] | Draft | [ ] | [ ] |
+| T-201 | Morphology | Regular paradigm | [ ] | Draft | [ ] | [ ] |
+| T-301 | Syntax | Basic transitive clause | [ ] | Draft | [ ] | [ ] |
+| T-401 | Discourse | Short dialogue | [ ] | Draft | [ ] | [ ] |
+| T-501 | Translation | Idiomatic paraphrase | [ ] | Draft | [ ] | [ ] |
 
 ## 2. Phonology and Orthography Tests
 
@@ -18,13 +18,13 @@ Use this file to test generated forms and meaningful connected language. Give ev
 
 | ID | Form A | Form B | Claimed contrast | IPA | Result |
 |---|---|---|---|---|---|
-| P-001 | [ ] | [ ] | [ ] | [ ] | Pending |
+| T-101 | [ ] | [ ] | [ ] | [ ] | Pending |
 
 ### 2.2 Boundary and repair tests
 
 | ID | Underlying form | Rule sequence | Surface form | Orthographic form | Result |
 |---|---|---|---|---|---|
-| P-010 | [ ] | [ ] | [ ] | [ ] | Pending |
+| T-110 | [ ] | [ ] | [ ] | [ ] | Pending |
 
 ## 3. Paradigm Tests
 
@@ -32,14 +32,14 @@ Test one regular root, one root that activates a phonological rule, one irregula
 
 | ID | Root | Cell / construction | Derivation trace | Expected form | Result |
 |---|---|---|---|---|---|
-| M-001 | [ ] | [ ] | [ ] | [ ] | Pending |
+| T-201 | [ ] | [ ] | [ ] | [ ] | Pending |
 
 ## 4. Sentence Tests
 
 Provide an object-language line, a gloss line, and a free translation. Use the project's abbreviation key. Follow the Leipzig-style conventions selected for the project, but state local departures clearly.
 
 ```text
-S-001
+T-301
 [object-language sentence]
 [segmented gloss]
 “[free translation]”
@@ -66,7 +66,7 @@ Add a culturally central genre required by the brief, such as a ritual formula, 
 
 | Test ID | Original intended meaning | Back-translation / paraphrase | Difference found | Repair decision |
 |---|---|---|---|---|
-| T-001 | [ ] | [ ] | [ ] | [ ] |
+| T-501 | [ ] | [ ] | [ ] | [ ] |
 
 ## 7. Regression Log
 

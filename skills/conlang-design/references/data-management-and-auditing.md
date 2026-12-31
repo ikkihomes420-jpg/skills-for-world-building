@@ -25,8 +25,8 @@ Assign IDs that do not change when a spelling, gloss, or analysis changes. Avoid
 |---|---|---|
 | Lexical entry | `L-0001` | `L-0237` |
 | Example | `EX-001` | `EX-042` |
-| Phonological test | `P-001` | `P-014` |
-| Morphology test | `M-001` | `M-008` |
+| Phonological test | `T-101` | `T-114` |
+| Morphology test | `T-201` | `T-208` |
 | Decision | `D-001` | `D-017` |
 | Sound change | `SC-001` | `SC-012` |
 | Etymology relation | `E-001` | `E-104` |
@@ -51,7 +51,7 @@ Start from `templates/lexicon-template.csv`. Retain the core columns even if oth
 | `Etymology` | Parent/source and history reference | Use for historical or contact claims. |
 | `Register` | Neutral, formal, intimate, archaic, etc. | Use if socially marked. |
 | `ExampleID` | Corpus/example evidence | Add as soon as a usable example exists. |
-| `Status` | Controlled revision state | Required: `approved`, `provisional`, `deprecated`, or `exception`. |
+| `Status` | Controlled revision state | Required: `approved`, `proposed`, `deprecated`, or `open`. |
 
 ## Etymology Data Model
 

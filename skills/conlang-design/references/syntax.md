@@ -1,0 +1,6 @@
+# Clause construction laboratory
+Build a set of event cards using two animate participants whose roles can reverse. Mark the sole argument S, transitive agent A and patient P. Test pronouns, nouns and omitted arguments separately. Compare case, agreement and coordination pivots. Group S with A, P or a subset according to evidence in each domain. Probe active or split patterns by changing control, aspect and person independently.
+
+Derive baseline constituent order with full noun phrases. Repeat with a given object, narrow focus, wh-question, negation and embedded clause. Record alternative orders and their discourse cost. Test noun phrase order with demonstratives, classifiers, numerals, relative clauses and possessor chains. Separate grammatical gender assignment from agreement sites. Test dual and collective readings where relevant.
+
+For each causative, applicative, passive or antipassive track roles before and after, demoted arguments, case, agreement and whether the new argument can be questioned or relativized. Try an intransitive and a transitive base. For complementation contrast reported speech, desire and perception. For clause chains swap the continuing participant and mark how speakers recover reference. Deliver a licensed example, a blocked reading and a repair for every productive claim under review.

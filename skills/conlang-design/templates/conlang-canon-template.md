@@ -5,6 +5,10 @@
 > **Design owner:** [Name or project]  
 > **Scope:** [Naming language / synchronic grammar / historical family / auxiliary language / other]
 
+**Maturity and evidence** [Level 0–6, demonstration, gaps, separate history and dialect depth]
+**World links** [Community IDs, location IDs, historical events, rights and evidence]
+**Evaluation** [Held-out scene, results and affected line IDs]
+
 ## 1. Design Brief
 
 Write a one-paragraph design promise explaining what the language is for, who uses it, how much naturalism it aims for, which aesthetic or communicative constraints are non-negotiable, and how completion will be judged.
@@ -12,10 +16,10 @@ Write a one-paragraph design promise explaining what the language is for, who us
 | Decision | Canonical answer | Status | Rationale / evidence |
 |---|---|---|---|
 | Intended use | [e.g., dialogue in a novel] | Approved | [Why this scope?] |
-| Speaker community | [Who, where, when, with whom?] | Provisional | [Social/historical basis] |
+| Speaker community | [Who, where, when, with whom?] | Proposed | [Social/historical basis] |
 | Naturalism target | [Stylized / moderate / rigorous] | Approved | [Design trade-off] |
 | Time depth | [Synchronic stage / proto-language / family] | Approved | [What stages are required?] |
-| Aesthetic target | [Audible, visual, rhythmic goals] | Provisional | [How will this be tested?] |
+| Aesthetic target | [Audible, visual, rhythmic goals] | Proposed | [How will this be tested?] |
 | Hard constraints | [Required, forbidden, or avoidance constraints] | Approved | [Compatibility conditions] |
 | Completion test | [Corpus, grammar, lexicon, or production target] | Approved | [Measurable criterion] |
 

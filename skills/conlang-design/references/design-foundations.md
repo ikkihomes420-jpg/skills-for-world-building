@@ -1,0 +1,6 @@
+# Design foundations
+Start with a scene and an audience. Extract three utterances or names the finished work must support and a counterexample outside scope. Record medium, speaker anatomy, desired learnability, recognizability, depth, audience pronunciation limits, exclusions and canon. Rank conflicts explicitly. When a director needs readable names and historians want opaque spellings, keep a historical spelling beside a performance key. Record who can approve changes.
+
+Pick the design promise. For an auxiliary language compare reading errors and comprehension with intended learners. For an engineered language try ambiguous scopes and parsing failures. For an artlang test style across unrelated scenes. For a naming project ask a reader to distinguish two nearby places by ear. For signed or nonhuman communication replace voice-specific assumptions with modality-specific units, simultaneity and perception tests. Declare expertise gaps.
+
+Prototype two contrasting solutions to the hardest scene. Compare clarity, expressive cost, consistency and effort to extend. Keep the chosen analysis and a reason for rejecting the alternative. Set aside one fresh scene for evaluation before expanding the inventory.
